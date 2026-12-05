@@ -209,7 +209,7 @@
     color: #ddd6fe;
   }
 
-  /* 三张按钮卡片 */
+  /* 卡片网格 */
   .grid-box {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -327,7 +327,7 @@
     animation-duration: 2s;
   }
 
-  /* 原地自转，不再左右晃 */
+  /* 原地自转 */
   @keyframes rocketStatic3D {
     0% {
       transform: rotateY(0deg);
@@ -511,8 +511,8 @@
     </div>
 
     <div class="grid-box">
-      <!-- 卡片1：主卡网 原地稳定3D旋转 -->
-      <a href="https://ys.melognb.cn/shop/78NB" class="card-link">
+      <!-- 通栏 主卡网：3D火箭 -->
+      <a href="https://ys.oopb.cn/shop/78NB" class="card-link card-full">
         <div class="card rocket-card">
           <div class="rocket-stage">
             <span class="rocket-icon">🚀</span>
@@ -523,15 +523,23 @@
           <div class="desc">卡网</div>
         </div>
       </a>
-      <!-- 卡片2 -->
-      <a href="https://qun.qq.com/universal-share/share?ac=1&authKey=ZRcy%2Bbff3r5o4y8GBddqA8mVyFPoMd46udjh3dP4yVohDNxXrAmQ79qn1Qa7LKBw&busi_data=eyJncm91cENvZGUiOiI5MDEwMTU0NjMiLCJ0b2tlbiI6Ik9MWG4zNHZoYXVwWWxab0JUTGNVbFpYNmNnMXZPZFlIK1pyMm0wM2FVWUdzMnF1NW05Nkh3NGVQTVA2Sko5QXIiLCJ1aW4iOiIzOTcwNTgyMTEwIn0%3D&data=ZKC1iTI6W0U08JfcOF2AYKgTSZ9L-iaJeNiGmobrz0hnOTjjcBYg67urtfUTogfTYZx4XB2iRcLUa3W7WGKkcQ&svctype=4&tempid=h5_group_info" class="card-link">
+      <!-- 备用卡网：🔗 表情 -->
+      <a href="https://ysfk.melognb.com/shop/78NB" class="card-link">
+        <div class="card">
+          <div class="icon">🔗</div>
+          <div class="name">备用卡网</div>
+          <div class="desc">备用卡网</div>
+        </div>
+      </a>
+      <!-- QQ群 -->
+      <a href="https://qm.qq.com/q/qeljFLbHO0" class="card-link">
         <div class="card">
           <div class="icon">💬</div>
           <div class="name">QQ群</div>
           <div class="desc">加入QQ群</div>
         </div>
       </a>
-      <!-- 卡片3 -->
+      <!-- 官方TG频道 -->
       <a href="https://t.me/qiba007" class="card-link card-full">
         <div class="card">
           <div class="icon">📡</div>
@@ -649,6 +657,5 @@
   createParticles();
   draw();
 </script>
-<script type="text/javascript" id="myhk" src="https://myhkw.cn/api/player/179369960431" key="179369960431" m="1"></script>
 </body>
 </html>
