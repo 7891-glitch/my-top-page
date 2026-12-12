@@ -48,13 +48,19 @@
     pointer-events: none; z-index: 2;
   }
   .top-line::before {
-    content: ""; width: 40%; height: 100%; border-radius: 99px;
+    content: "";
+    width: 40%;
+    height: 100%;
+    border-radius: 99px;
     background: linear-gradient(90deg, transparent, #e8c36a, transparent);
     animation: pushBreath 2.8s ease-in-out infinite;
   }
   .top-line::after {
-    content: ""; position: absolute; top: 0; left: 50%;
-    width: 8px; height: 4px; border-radius: 99px; background: #ffe9a8;
+    content: "";
+    position: absolute; top: 0; left: 50%;
+    width: 8px; height: 4px;
+    border-radius: 99px;
+    background: #ffe9a8;
     transform: translateX(-50%);
     animation: coreBreath 2.8s ease-in-out infinite;
   }
@@ -73,7 +79,8 @@
     width: 140px; height: 140px; margin: 0 auto 24px;
     border-radius: 50%; border: 3px solid #c9a24a;
     background: #0d0d0c; overflow: hidden;
-    animation: avatarShine 2.8s ease-in-out infinite;
+    animation: avatarShine 3.4s ease-in-out infinite;
+    animation-delay: -1.2s;
   }
   @keyframes avatarShine {
     0%,100% {
@@ -107,14 +114,21 @@
     border: 1.5px solid rgba(201,162,74,.55);
     color: #e8c36a; font-size: 20px; font-weight: 600; letter-spacing: 1px;
     text-decoration: none; overflow: hidden;
-    animation: borderShine 2.8s ease-in-out infinite;
+    animation: borderShine 3.0s ease-in-out infinite;
+    animation-delay: -2.1s;
   }
+  .btn:nth-child(2) { animation-delay: -1.1s; }
+  .btn:nth-child(3) { animation-delay: -0.2s; }
   .btn::after {
     content: ""; position: absolute; inset: 0;
     background: linear-gradient(90deg, rgba(232,195,106,0), rgba(232,195,106,.3), rgba(232,195,106,0));
     transform: translateX(-100%);
-    animation: fillSweep 2.8s ease-in-out infinite; pointer-events: none;
+    animation: fillSweep 3.6s ease-in-out infinite;
+    animation-delay: -0.7s;
+    pointer-events: none;
   }
+  .btn:nth-child(2)::after { animation-delay: -1.9s; }
+  .btn:nth-child(3)::after { animation-delay: -3.0s; }
   @keyframes borderShine {
     0%,100% { border-color: rgba(201,162,74,.45); box-shadow: 0 0 4px rgba(201,162,74,.15); }
     50%     { border-color: rgba(240,210,130,1); box-shadow: 0 0 16px rgba(232,195,106,.55); }
